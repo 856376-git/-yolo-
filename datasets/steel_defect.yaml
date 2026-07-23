@@ -1,0 +1,16 @@
+﻿# 钢材表面缺陷检测数据集配置（共 6 类）
+# 训练前请将 train / val / test 改为自己本机数据集的绝对路径
+path: D:/SteelDetection/datasets/steel_defect  # 数据集根目录（统一用正斜杠，避免 Windows 转义）
+train: train/images  # 训练集相对路径
+val:   valid/images  # 验证集相对路径
+test:  test/images   # 测试集相对路径
+
+# 类别数（严格对应索引 0-5）
+nc: 6
+names:
+  0: crazing          # 裂纹
+  1: inclusion       # 夹杂
+  2: patches         # 斑块
+  3: pitted_surface  # 麻点
+  4: rolled_in_scale  # 压入氧化铁皮
+  5: scratches       # 划痕
